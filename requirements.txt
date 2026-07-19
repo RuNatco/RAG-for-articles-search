@@ -1,0 +1,9 @@
+pandas==3.0.3
+pyarrow==25.0.0
+beautifulsoup4==4.15.0
+lxml==6.1.1
+rank-bm25==0.2.2
+scikit-learn==1.9.0
+numpy==2.5.1
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
